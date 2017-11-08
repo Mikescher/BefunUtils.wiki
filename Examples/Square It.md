@@ -1,5 +1,3 @@
-###Square It
-
 An implementation of the game [Square It](http://en.wikipedia.org/wiki/Dots_and_Boxes). Complete with a computer opponent.
 
 ```textfunge

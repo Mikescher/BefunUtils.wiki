@@ -1,5 +1,3 @@
-###PI Calculation
-
 Calculates PI to a certain degree with the Monte Carlo algorithm
 
 ```textfunge

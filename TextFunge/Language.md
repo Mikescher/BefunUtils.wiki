@@ -4,7 +4,7 @@ Most constructs are very similar to C and Pascal, so you won't have trouble writ
 > *Note:*  
 > TexFunge programs are case-insensitive. *(but please be consistent with your naming)*
 
-###Program structure
+### Program structure
 
 A TextFunge program starts with the keyword `program` and the program name and ends with `end`
 
@@ -26,7 +26,7 @@ This method is called upon the beginning and when this method has finished the p
 
 You can specify a display by writing `: display[width, height]`, if the display is not specified its has a width and height of zero.
 
-###Types
+### Types
 
 TextFunge knows 9 different variable types:
 
@@ -59,7 +59,7 @@ digit[4] d2;
  
 You can freely cast all value types into each other and all array-types with the same length (see *Casts* for more information)
 
-###Variables
+### Variables
 
 Between each method header and the `begin` keyword you can specify local variables under the `var` keyword:
 
@@ -93,7 +93,7 @@ To access a variable as whole just write its name, to access an specific array i
 var_1[0] = var_2[4 + 1];
 ```
 
-###Constants
+### Constants
 
 At the same position as global variables can (global) constants be defined:
 
@@ -111,7 +111,7 @@ So constants are only *syntactical sugar* and result in the same as writing the 
 > *Note:*  
 > You can only define constants for value types, array constants are not *yet* supported.
 
-###Literals
+### Literals
 
 You can specify (Base-10) integer literals by simply writing the number:
 
@@ -169,7 +169,7 @@ And Array literals are the values inside of a set of curly braces:
 {true, false, true}
 ```
 
-###Methods
+### Methods
 
 Methods consist of 2 parts, the header and the body:
 
@@ -199,7 +199,7 @@ And finally between `begin` and `end` you can write your code.
 > If the return type is void the compiler can automatically add an return to the end.
 
 
-###Control Structures
+### Control Structures
 
 #### If / Elsif
 
@@ -306,8 +306,9 @@ And you can write goto statements with the keyword `goto`
 > *Note:*  
 > Use goto's sparely, they are pretty slow and I'm not sure if they are bug-free.
 
-###Expressions
-####Mathematical operators
+### Expressions
+
+#### Mathematical operators
 
 You can use the normal mathematical operators `+`, `-`, `*`, `/`, `%` (modulo), `(` and `)`.  
 Normal precedence rules apply
@@ -316,7 +317,7 @@ Normal precedence rules apply
 a = ((5 + 5)*4 - 10)/-1 % 4;
 ```
 
-####Boolean operators
+#### Boolean operators
 
 You can use the boolean operators `&&` (AND), `||` (OR), `^` (XOR), `!` (NOT).
 
@@ -325,7 +326,7 @@ a = (10 == x) ^ true;
 b = !(10 == x);
 ```
 
-####Comparison
+#### Comparison
 
 You can use the normal c-like comparison operators `==`, `!=`, `<`, `>`, `<=` and `>=`
 
@@ -335,9 +336,9 @@ while (a < 100 && a > -100) do
 end 
 ```
 
-###Special Statements
+### Special Statements
 
-####Random
+#### Random
 
 You can either generate a random boolean value by using `rand`, or a random integer value by using `rand[?]`.
 
@@ -352,7 +353,7 @@ end
 > *Note:*  
 > Be aware that in the example above not all values are equally distributed (4^6 % 10 != 0), but approximately it is good, and it becomes better with bigger values for n.
 
-####Quit
+#### Quit
 
 The statement `quit`, `stop` or `close` instantly terminates the program. The main method will always implicitly have an `quit` at the end.
 
@@ -363,7 +364,7 @@ if (error != 0) then
 end
 ```
 
-####Code block
+#### Code block
 
 You can start everywhere a new code block, it probably wont change the resulting program but has its use in structuring the source code.
 
@@ -376,7 +377,7 @@ end
 // Code
 ```
 
-####De-/Increment
+#### De-/Increment
 
 With `++` and `--` you can increment/decrement a variable in a shorter way than a assignment.
 
@@ -385,7 +386,7 @@ a++;
 a = a + 1; // equally
 ```
 
-####Assignments
+#### Assignments
 
 With a single `=` you can assign a value to a variable.
 
@@ -394,7 +395,7 @@ a = 3;
 b[3] = 0;
 ```
 
-###Method calls
+### Method calls
 
 Method calls are pretty much like in every other language.
 
@@ -403,7 +404,7 @@ method_1(0, 6, "hello");
 method_2(getA(), getB(0));
 ```
 
-###Comments
+### Comments
 
 You can write either full line comments with `//` or block comments with `/*` and `*/`
 
@@ -417,7 +418,7 @@ You can write either full line comments with `//` or block comments with `/*` an
 method_99( /* comment */ ); 
 ```
 
-###Casts
+### Casts
 
 TextFunge supports explicit and implicit casting.
 
@@ -443,9 +444,9 @@ begin
 > Also casting something from an boolean does not always result in `0` or `1` (it results in `0` / `not 0`). If you want this you can enable "explicit boolean casting" in the compiler options.
 
 
-###Input/Output
+### Input/Output
 
-####Out
+#### Out
 
 With the statement `out` you can output either a value or a string:
 
@@ -456,7 +457,7 @@ out "Hello World";
 out var_1;
 ```
 
-####OutF
+#### OutF
 
 `Outf` is a shortcut to writing multiple `out` statement. You can give it a comma-separated list of expressions to output
 
@@ -464,7 +465,7 @@ out var_1;
 out 99, 'a', "Hello World", var_1;
 ```
 
-####In
+#### In
 
 With the `In` Statement you can ask the user for a value, the input routine differs when you give it a integer variable or a character variable.
 

@@ -1,5 +1,3 @@
-###Maze Generator
-
 Generates a Maze on the display with the [Hunt&Kill algorithm](http://weblog.jamisbuck.org/2011/1/24/maze-generation-hunt-and-kill-algorithm) - thens solves is by recursively trying every path
 
 ```textfunge

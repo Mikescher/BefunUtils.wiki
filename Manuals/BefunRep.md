@@ -39,7 +39,7 @@ The binary safe format is not really human readable, to get the results in a bet
 
 > **\> BefunRep -safe="binsafe.bin" -reset -lower=-100 -upper=3500 -iterations=-1 -q -out="csvoutput.csv"**
 
-Similiar to the statistics you can also use the iterations=0 trick to generate an output of an existing safe
+Similar to the statistics you can also use the iterations=0 trick to generate an output of an existing safe
 
 > **\> BefunRep -safe="binsafe.bin" -iterations=0 -out="csvoutput.csv"**
 

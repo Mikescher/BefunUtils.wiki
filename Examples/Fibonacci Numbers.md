@@ -1,5 +1,3 @@
-###Fibonacci numbers
-
 Calculates the [Fibonacci sequence](http://en.wikipedia.org/wiki/Fibonacci_number)
 
 ```textfunge

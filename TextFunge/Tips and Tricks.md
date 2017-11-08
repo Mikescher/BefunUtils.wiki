@@ -1,6 +1,6 @@
 Here a few tricks for programming with BefunGen:
 
-###Horizontal size
+### Horizontal size
 
 Normally a program only grows in height, the more instructions your program has the greater is the height of the generated code.
 
@@ -18,12 +18,12 @@ Here are a few common cases which compile to long single lines:
 
 Neither of these things has any real consequence - except your program having a lot of empty space.
 
-###Display as array
+### Display as array
 
 If you are in need of a really big array, or of a 2 dimensional array you can use the display for that.
 
-The display is an easy way of having an **global** 2dimensional array, that is easily visible to the user.
+The display is an easy way of having an **global** 2-dimensional array, that is easily visible to the user.
 
-###Constants
+### Constants
 
 You can without hesitation use constants in your program, they are inlined on compilation and have no performance cost at all.

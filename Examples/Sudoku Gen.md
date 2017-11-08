@@ -1,5 +1,3 @@
-###Sudoku Generator
-
 Generates a random (but valid) Sudoku puzzle
 
 ```textfunge

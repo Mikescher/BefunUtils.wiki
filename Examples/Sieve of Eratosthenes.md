@@ -1,5 +1,3 @@
-###Sieve of Erasthothenes
-
 Calculates the primes between 0 and 19200 with the sieve of Erasthothenes
 
 ```textfunge

@@ -14,10 +14,10 @@ You can safe your code in the menu or by pressing `STRG+S`. 3 different files wi
 
 If you want to set an initial display value (see the topic `TextFunge` for more information) you can modify the tab `Display` beside the tab `code`.
 To build the project simply choose a  build configuration (Debug and Release are the defaults) and click `Build`.
-The builded Befunge files will end up in the sub-folder `projectname\configname`.  
+The build Befunge files will end up in the sub-folder `projectname\configname`.  
 To test the program you can also choose run, this will build the project and then open it in BefunExec.
 
-##Build configurations
+## Build configurations
 
 With the build configurations dialog you can modify the build process
 
@@ -29,15 +29,15 @@ With the build configurations dialog you can modify the build process
 > - **NOP-cells** are the unused parts of the program, they are neither variable space, nor commands.  
 > The PC will enter them and they should never be evaluated.
 
-###General
+### General
 
 > General BefunWrite Settings
 
  - **Name**
  
-###Execution
+### Execution
  
-####BefunExec Settings
+#### BefunExec Settings
  
  - **Debugging Enabled**: Enable debugging options (warnings on unexpected behaviours)
  - **Start Paused**: Starts the program non-running
@@ -51,9 +51,9 @@ With the build configurations dialog you can modify the build process
  - **Lifetime Tail**: The time (in ms) until the tail has faded away
  - **Start zoomed in on display**: Set the initial zoom fitting for the display
  
-###Code Generation
+### Code Generation
  
-####BefunGen Settings
+#### BefunGen Settings
  
   - **Number literal representation**: The used algorithm for presenting number literals
   - **Optimize double string-mode**: Try to combine two adjacent `"` together
@@ -74,7 +74,7 @@ With the build configurations dialog you can modify the build process
   - **Remove unused methods**: Don't include methods that get never called
 
  > **Warning !**
- > If **Prevent Display overflow** is not set you can write into your own program and cause *really* strange behaviour.  
+ > If **Prevent Display overflow** is not set you can write into your own program and cause *really* strange behavior.  
  > If you choose this path you have to prevent an out-of-bounds display access for yourself.
 
  Be aware that it is wise to leave most code generation settings on their default values.  

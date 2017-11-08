@@ -1,5 +1,3 @@
-###Fizz Buzz
-
 A simple implementation of the [Fizz Buzz](http://en.wikipedia.org/wiki/Fizz_buzz) game.
 
 ```textfunge

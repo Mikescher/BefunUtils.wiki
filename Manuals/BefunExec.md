@@ -5,7 +5,7 @@ BefunExec is a fast Befunge-93 interpreter.
 BefunExec can either be controlled over the menu or by keyboard shortcuts.
 You can read about the shortcuts and the command line parameters in the console window of BefunExec.
 
-##Program
+## Program
 
 In the center you can see the program, depending on your options highlighted or not.  
 You can zoom in either with your mouse wheel or by dragging a selection box. With `Esc` can you go one zoom level back.
@@ -16,11 +16,11 @@ You can also change the simulation speed with the shortcuts `1` to `5` and add b
  > **Tip:**  
  > Access debug information like FPS and your current interpretation speed by holding `tab`
 
-##Stack
+## Stack
 
 On the left side is the current program stack, if you have enabled it you can see behind the numbers the ASCII representation of the number.
 
-##In/Output
+## In/Output
 
 Every output is written into the output field and the console, you can also access all the output over the menu entry "show output".
 
@@ -30,7 +30,7 @@ If the buffer is empty the program will pause until there is a character in it w
 
 When the programs reads a number on the other side will always pause the program and ask the user to enter a number.
 
-##Settings
+## Settings
 
 Over the menu you can change a few settings:
 
@@ -41,7 +41,7 @@ Over the menu you can change a few settings:
  - **Skip NOP's**: Skip continuous White spaced
  - **Debug mode**: While in debug mode you will be warned of operations that would never occur in a BefunGen created program (wrap-around-edge, pop empty stack ...)
 
-###Extended Syntax Highlighting
+### Extended Syntax Highlighting
 
 ![](https://raw.githubusercontent.com/Mikescher/BefunUtils/master/README-FILES/BefunExec_ESH_example.png)
 

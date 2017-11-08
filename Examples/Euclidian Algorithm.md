@@ -1,5 +1,3 @@
-###The Euclidean algorithm
-
 A simple, *recursive* implementation of the [euclidian algorithm](http://en.wikipedia.org/wiki/Euclidean_algorithm)
 
 ```textfunge
